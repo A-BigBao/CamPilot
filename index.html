@@ -274,7 +274,7 @@
         <p>
             We propose <strong>CamPilot</strong>, a novel framework that achieves precise camera control in video generation. 
             By leveraging a camera-aware 3D decoder based on <strong>3D Gaussian Splatting (3DGS)</strong>, CamPilot efficiently evaluates geometric consistency 
-            and provides robust reward signals for reinforcement learning. This approach overcomes the computational bottlenecks 
+            and provides robust reward signals for feedback learning. This approach overcomes the computational bottlenecks 
             of traditional methods and enables strict adherence to camera trajectories.
         </p>
     </div>
@@ -317,7 +317,7 @@
 
     <div class="video-list">
         <h2 class="section-title">Ablation Studies<br>
-            From Left to Right: [ Generated Video, Input Image, Rendered Video ]</h2>
+            From Left to Right: [ Input Image, Generated Video, Rendered Video ]</h2>
 
         <div class="ablation-group">
             <div class="video-row">
@@ -341,33 +341,11 @@
             </div>
         </div>
 
-        <div class="ablation-group">
-            <div class="video-row">
-                <div class="ablation-label">w/o ReFL (3)</div>
-                <video controls autoplay loop muted playsinline src="videos/ablation/w_o ReFL_3.mp4"></video>
-            </div>
-            <div class="video-row">
-                <div class="ablation-label">w/ ReFL (3)</div>
-                <video controls autoplay loop muted playsinline src="videos/ablation/w_ ReFL_3.mp4"></video>
-            </div>
-        </div>
-
-        <div class="ablation-group">
-            <div class="video-row">
-                <div class="ablation-label">w/o ReFL (4)</div>
-                <video controls autoplay loop muted playsinline src="videos/ablation/w_o ReFL_4.mp4"></video>
-            </div>
-            <div class="video-row">
-                <div class="ablation-label">w/ ReFL (4)</div>
-                <video controls autoplay loop muted playsinline src="videos/ablation/w_ ReFL_4.mp4"></video>
-            </div>
-        </div>
-
     </div>
 
     <div class="video-list">
         <h2 class="section-title">Results with Different Scales<br>
-            From Left to Right: [ Generated Video, Input Image, Rendered Video ]</h2>
+            From Left to Right: [  Input Image, Generated Video, Rendered Video ]</h2>
 
         <div class="video-row">
             <video controls autoplay loop muted playsinline src="videos/scale/scale1.mp4"></video>
